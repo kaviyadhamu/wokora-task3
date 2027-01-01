@@ -2,7 +2,7 @@
 
 A coffee poll: vote for your favourites and watch the counts and the Top 5 change without reloading. The Express API counts one vote per coffee from each browser and never loses a vote.
 
-**Live app:** PASTE YOUR RENDER LINK HERE
+**Live app:** https://wokora-task3.onrender.com
 
 **Built for:** Workora Full Stack Development, Task 3 (Coffee Rating Application)
 
@@ -38,6 +38,4 @@ Every error comes back as JSON: `{ "error": "what went wrong" }`.
 - `npm run check` runs check-api.mjs against the running server (add a URL to test the live app).
 - WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
 
-## What this project taught me
 
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
